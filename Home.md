@@ -1,4 +1,7 @@
 ### [SDKVersion](https://github.com/121104115wyb/repository)
+* Language : kotlin or java
+* Suggestion Android SDK：24 and above
+* Device Suppourt: Devices that support Android and support Bluetooth Low Energy
 
 ### How to use
 * You first need to develop the code to implement the Bluetooth read and write function, or you can use the data provided in the demo to implement the Bluetooth read and write function, please refer to the demo for the specific code
