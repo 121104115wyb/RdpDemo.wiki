@@ -9,7 +9,7 @@
 ```
 dependencies {
 
-    implementation 'com.renogy.rdpsdk:android:1.0.0'
+    implementation 'com.renogy.rdpsdk:android:1.0.2'
 }
 ```
 
